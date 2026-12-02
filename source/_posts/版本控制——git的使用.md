@@ -45,14 +45,21 @@ date: 2026-11-22 19:36:14
 
 5. 远程提交到Github
 1、commit结束后，点击Publish Branch，即提交到Github上（需要事先配置自己的Github账号）。
+
 2、提交完成后在Graph区域能看见两个颜色块，分别为：
 ![main与origin/main](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202214948193.png)。
 - 本地仓库的分支叫做“main”
 - 远程仓库叫做“origin”，origin/main指的就是远程仓库上的main分支。
+
 Q:为什么要区别两个仓库呢？它们之间会有区别吗？
 A:是的，两个颜色块代表项目所处的位置：“main”表示在本地，项目处于哪一阶段的commit；而“origin/main”表示在远端仓库，项目又处于哪一阶段的commit。
-当两个颜色块位于同一commit上时，代表此时本地与远端仓库的项目进度一致。
+
+- 当两个颜色块位于同一commit处时，代表此时本地与远端仓库的项目进度一致。
 ![本地与Github上一致](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202215711493.png)
+- 而当二者位于不同commit处时，则代表本地与远端进度不一致（远端的未及时更新）。
+![进度不一致](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202220032370.png)
+
+3、commit完成后，为了使远端仓库与本地进度一致，就要“push”。
 
 
 
