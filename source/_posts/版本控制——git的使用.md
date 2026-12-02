@@ -49,7 +49,12 @@ date: 2026-11-22 19:36:14
 2、提交完成后在Graph区域能看见两个颜色块，分别为：
 ![main与origin/main](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202214948193.png)。
 - 本地仓库的分支叫做“main”
-- 远程仓库叫做“origin”，origin/main指的就是远程仓库上的main分支。
+- “origin”是remote name，可以理解为本地Git仓库对Github远程仓库的一个备注。因为一个本地Git仓库可以**同时关联多个远程仓库**（比如同时推Github、Gitee、公司内网仓库等），有了备注就可以区分。而这个remote name备注本质上是对远程仓库的URL起的名字，便于命令行推送：
+```
+git push origin main #没有origin这个备注的话，就只能把URL一长串老老实实写在代码里：git push https://xxx/xxx/xxx.git main 非常繁琐。
+```
+
+origin/main指的就是Github远程仓库上的main分支。
 
 Q:为什么要区别两个仓库呢？它们之间会有区别吗？
 A:是的，两个颜色块代表项目所处的位置：“main”表示在本地，项目处于哪一阶段的commit；而“origin/main”表示在远端仓库，项目又处于哪一阶段的commit。
@@ -59,10 +64,15 @@ A:是的，两个颜色块代表项目所处的位置：“main”表示在本�
 - 而当二者位于不同commit处时，则代表本地与远端进度不一致（远端的未及时更新）。
 ![进度不一致](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202220032370.png)
 
-3、commit完成后，为了使远端仓库与本地进度一致，就要“push”。
+3、commit完成后，为了使远端仓库与本地进度一致，就要“push”（同步更改）
+
+- 上传到Github后，可以修改Github上此项目（仓库）的名字，不一定要和本地的文件夹名字一样：在仓库的settings里面修改仓库名。
+- 也可以在Github上先创建新仓库，再在vscode上git init时选择那个远端仓库：
+1、前面相同操作commit之后，不要立刻点击publish branch。
+2、在source control右边的“···”里，点击remote，点击添加远程存储库，选择目标仓库
+3、取一个remote name，一般第一个远程仓库建议命名为“origin”。
+4、好了之后再publish branch同步即可。
 
 
 
 
-
-远程仓库叫做“origin”，origin/main指的就是远程仓库上的main分支。
