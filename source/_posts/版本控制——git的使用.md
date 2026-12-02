@@ -27,8 +27,7 @@ date: 2026-11-22 19:36:14
 
 2. 在仓库根目录创建.gitignore文件
 这个文件里存放不想让Git管理的一些文件，有助于让项目开发起来更容易。
-```
-.gitignore
+```.gitignore
   1、文件名
   2、目录/（整个目录下的所有文件） #比如_pycache_/
 ```
@@ -47,7 +46,7 @@ date: 2026-11-22 19:36:14
 1、commit结束后，点击Publish Branch，即提交到Github上（需要事先配置自己的Github账号）。
 
 2、提交完成后在Graph区域能看见两个颜色块，分别为：
-![main与origin/main](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202214948193.png)。
+![main与origin/main](https://cdn.jsdelivr.net/gh/dengxuduo408-commits/image-bed@main/img/20261202214948193.png)
 - 本地仓库的分支叫做“main”
 - “origin”是remote name，可以理解为本地Git仓库对Github远程仓库的一个备注。因为一个本地Git仓库可以**同时关联多个远程仓库**（比如同时推Github、Gitee、公司内网仓库等），有了备注就可以区分。而这个remote name备注本质上是对远程仓库的URL起的名字，便于命令行推送：
 ```
