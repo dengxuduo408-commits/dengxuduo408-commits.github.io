@@ -1,5 +1,5 @@
 ---
-title: claude code的初级用法
+title: 【AI】claude code的初级用法
 tags:
   - Claude code
 categories:

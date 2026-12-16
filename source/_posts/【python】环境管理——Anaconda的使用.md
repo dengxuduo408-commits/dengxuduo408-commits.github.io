@@ -1,5 +1,5 @@
 ---
-title: 【Python】虚拟环境管理——Anaconda的使用
+title: 【python】虚拟环境管理——Anaconda的使用
 tags:
   - Anaconda
   - Python虚拟环境
